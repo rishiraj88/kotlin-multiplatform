@@ -1,2 +1,2 @@
 # kotlin-multiplatform
-KMP for mobile app development
+Mobile app demonstrations, built with KMP, while making a deep dive.
